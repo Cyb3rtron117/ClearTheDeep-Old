@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 30be0f20a03b7cc418f5442f9dc0e5a1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - teleportPos: {instanceID: 0}
+  - rb: {instanceID: 0}
+  - barrel1: {fileID: 1552018386250305428, guid: 9f2e16b15dd91d84bb252784f9486b5a, type: 3}
+  - barrel2: {fileID: 4787827351846855272, guid: 9f2e16b15dd91d84bb252784f9486b5a, type: 3}
+  - barrel3: {fileID: -1051576060183992645, guid: 9f2e16b15dd91d84bb252784f9486b5a, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
